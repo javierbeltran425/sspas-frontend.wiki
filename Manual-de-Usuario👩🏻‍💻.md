@@ -11,7 +11,7 @@
 </p>
 
 ### * Ejes
-En estos apartados encontraremos cada uno de los ejes y un pequeño resumen de lo que se encontrara en cada uno. 
+En estos apartados encontraremos cada uno de los ejes y un pequeño resumen de lo que se encontrará en cada uno. 
 <p align="center">
   <img width="500" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/ejes%202.png">
   <img width="500" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Ejes.png">
@@ -28,11 +28,11 @@ En estos apartados se encontrará una descripción del contenido de cada página
 ![página ejes](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/vista%20ejes.png)
 
 ### * Problemáticas y Estrategias
-En estos apartados se encontrara información de la problematica y las estrategias de cada uno de los ejes. 
+En estos apartados se encontrará información de la problematica y las estrategias de cada uno de los ejes. 
 ![Ejes PE](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Informacion%20ejes.png)
 
 ### * Resultados
-En este apartado se encontraran los diferentes resultados de cada indicador.
+En este apartado se encontrarán los diferentes resultados de cada indicador.
 ![Resultados](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Resultados.png)
 
 ## 3. Página Indicadores
