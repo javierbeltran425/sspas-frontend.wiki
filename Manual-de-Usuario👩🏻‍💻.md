@@ -42,3 +42,20 @@ En este apartado se encontraran los diferentes resultados de cada indicador.
 <p align="center">
   <img width="760" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/indicador%20de%20interes.png">
 </p>
+
+## * Factor de interés
+<p align="center">
+  <img width="760" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/factor%20de%20interes.png">
+</p>
+
+## * Indicadores relacionados 
+![Indicadores reacionados](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/indicadores%20relacionados.png)
+
+## 4. Página Tabla Dinámica 
+![Tabla dinámica](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Tabla%20dinamica.png)
+
+## * Resúmen de Datos
+En este apartado se puede seleccionar un indicador y hacer combinaciones de factores de desagregación para hacer comparativas entre un factor contra otro, seleccionando el indicador de su interés y luego jugando con las combinaciones entre factores y valores.
+![Tabla dinámica datos](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Tabla%20dinamica%20datos.png)
+
+## 5. Página Mapa
