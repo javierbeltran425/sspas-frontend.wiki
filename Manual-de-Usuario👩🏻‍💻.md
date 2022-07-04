@@ -5,7 +5,7 @@
 ## 1. Página de inicio
  ![Inico](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Inicio.png)
 
-### * Menú
+   ### * Menú
 <p align="center">
   <img width="460" height="75" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Menu.png">
 </p>
