@@ -5,20 +5,20 @@
 ## 1. Página de inicio
  ![Inico](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Inicio.png)
 
-## * Menú
+### * Menú
 <p align="center">
   <img width="460" height="75" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Menu.png">
 </p>
 
-## * Ejes
-El sistema responde a los ejes de persecución del delito, prevención e la violencia, atención a víctimas y rehabilitación e inserción. En estos apartados encontraremos cada uno de los ejes, un pequeño resumen de lo que se encontrara en cada uno y el acceso a la pagina donde esta la información completa.
+### * Ejes
+En estos apartados encontraremos cada uno de los ejes y un pequeño resumen de lo que se encontrara en cada uno. 
 <p align="center">
   <img width="500" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/ejes%202.png">
   <img width="500" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Ejes.png">
 </p>
 
-## * Visor y Tabla dinámica 
-En estos apartados se encontrar una descripción del contenido que se encontrara en cada pagina y su botón de direccionamiento a cada apartado. 
+### * Visor y Tabla dinámica 
+En estos apartados se encontrará una descripción del contenido de cada página.
 <p align="center">
   <img width="550" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Visores%20y%20tabla%20dinamica.png
 ">
@@ -27,35 +27,58 @@ En estos apartados se encontrar una descripción del contenido que se encontrara
 ## 2. Página Ejes
 ![página ejes](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/vista%20ejes.png)
 
-## * Problemáticas y Estrategias
+### * Problemáticas y Estrategias
 En estos apartados se encontrara información de la problematica y las estrategias de cada uno de los ejes. 
 ![Ejes PE](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Informacion%20ejes.png)
 
-## * Resultados
+### * Resultados
 En este apartado se encontraran los diferentes resultados de cada indicador.
 ![Resultados](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Resultados.png)
 
 ## 3. Página Indicadores
 ![Página indicadores](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Vista%20indicadores.png)
 
-## * Selección del indicador 
+### * Selección del indicador 
 <p align="center">
   <img width="760" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/indicador%20de%20interes.png">
 </p>
 
-## * Factor de interés
+### * Factor de interés
 <p align="center">
   <img width="760" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/factor%20de%20interes.png">
 </p>
 
-## * Indicadores relacionados 
+### * Indicadores relacionados 
 ![Indicadores reacionados](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/indicadores%20relacionados.png)
 
 ## 4. Página Tabla Dinámica 
 ![Tabla dinámica](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Tabla%20dinamica.png)
 
-## * Resúmen de Datos
+### * Resúmen de Datos
 En este apartado se puede seleccionar un indicador y hacer combinaciones de factores de desagregación para hacer comparativas entre un factor contra otro, seleccionando el indicador de su interés y luego jugando con las combinaciones entre factores y valores.
 ![Tabla dinámica datos](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Tabla%20dinamica%20datos.png)
 
 ## 5. Página Mapa
+![Página mapa](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/mapa%20pagina.png)
+
+### * Selección del indicador
+<p align="center">
+  <img width="560" height="100" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/indicador%20mapa.png">
+</p>
+
+### * Mapa
+Botón "+" para acercar el mapa y botón "-" para alejar el mapa
+![mapa](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Mapa.png)
+
+### * Factor de interés
+<p align="center">
+  <img width="560" height="100" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/factor%20de%20interes%20mapa.png">
+</p>
+
+## 6. Página Descargas
+![página descargas](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/descargas.png)
+
+### * Seleccion del indicador 
+![Seleccion indicador](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/descargas2.png)
+
+
