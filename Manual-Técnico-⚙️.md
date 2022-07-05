@@ -1,19 +1,18 @@
 <p align="center">
-  <img width="260" height="250" src="https://i.imgur.com/CbEoRoI.png">
+  <img width="160" height="150" src="https://i.imgur.com/CbEoRoI.png">
 </p>
 
-<html>
-<body>
-<!--StartFragment-->
+# Índice
+- [1. Tecnologías](#1-Tecnologías)
+   - [1.1 React](#1.1-React)
+   - [1.2 Python](#1.2-Python)
+   - [1.3 Git](#1.3-Git)
+   - [1.4 VSCode](#1.4-VSCode)
+- [2. Librerías Necesarias](#2-Librerías-necesarias)
+- [3. Manejo de Errores](#3-Manejo-de-Errores)
+- [4. Licencia](#4-Licencia)
 
-**Índice**  
-1. [Primer apartado](#id1)
-2. [Segundo apartado](#id2)
-## Primer apartado<a name="id1"></a>Texto del primer apartado
-## Segundo apartado<a name="id2"></a>Texto del segundo apartado
+
+## 1. Teconoligas 
 
 
-
-<!--EndFragment-->
-</body>
-</html>
