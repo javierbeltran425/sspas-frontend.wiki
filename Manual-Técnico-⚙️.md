@@ -185,6 +185,11 @@ Algunas caracteríticas de SonarQube son:
 
 * Es ampliable con el uso de complementos.
 
+<p align="center">
+  <img width="800" height="550" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/errores2.png">
+
+![Errores](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Errores.png)
+
 Para obtener más información sobre SonarQube puede visitar su página web: [https://www.sonarqube.org/](https://www.sonarqube.org/)
 
 
