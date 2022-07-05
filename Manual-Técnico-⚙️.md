@@ -219,4 +219,4 @@ La GPLv3 es compatible con más licencias que la GPLv2; le permite efectuar comb
 <p align="center">
   <img width="760" height="450" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/1Gplv3.png">
 
-Para obtener más información sobre La licencia GPL v3 puede visitar su página web:[https://www.gnu.org/licenses/gpl-3.0.html](https://www.gnu.org/licenses/gpl-3.0.html)
+Para obtener más información sobre La licencia GPL v3 puede visitar su página web: [https://www.gnu.org/licenses/gpl-3.0.html](https://www.gnu.org/licenses/gpl-3.0.html)
