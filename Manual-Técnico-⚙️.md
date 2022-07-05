@@ -211,7 +211,7 @@ A diferencia de la GPLv2, la GPLv3 contiene una licencia explícita de patentes 
 
 * Compatibilidad entre licencias: Con la GPLv3 se puede combinar el código publicado bajo la otra licencia con el código publicado bajo la GPL de GNU en un programa más amplio. Todas las versiones de la GPL de GNU permiten efectuar tal combinación de forma privada; también permiten la distribución de dichas combinaciones siempre que éstas se publiquen bajo la GPL de GNU. La otra licencia es compatible con la GPL si también lo permite.
 
-La GPLv3 es compatible con más licencias que la GPLv2; le permite efectuar combinaciones con código que tenga determinados requisitos adicionales que no figuran en la propia GPLv3. La sección 7 ofrece más información acerca de esto e incluye la lista de requisitos adicionales permitidos.
+La GPLv3 es compatible con más licencias que la GPLv2; le permite efectuar combinaciones con código que tenga determinados requisitos adicionales que no figuran en la propia GPLv3.
 
 
 
