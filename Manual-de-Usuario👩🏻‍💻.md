@@ -4,23 +4,42 @@
 ## Índice 
 1. [Página de inicio](#1-página-de-inicio)
 
-   i. [React Native](#i-react-native)
+   i. [Menú](#i-Menú)
 
-   ii. [Python](#ii-python)
+   ii. [Ejes](#ii-Ejes)
 
-   iii. [Git](#iii-git)
-
-   iv. [VS Code](#iv-vs-code)
-
-2. [Librerías necesarias](#2-librerías-necesarias)
-
-   i. [Leaflet](#i-leaflet)
-
-   ii. [Tailwind CSS](#ii-tailwind-css)
+   iii. [Visor y Tabla dinámica](#iii-visor-y-tabla-dinámica)
 
 
-3. [Manejo de Errores](#3-manejo-de-errores)
-4. [Licencia](#4-licencia)
+2. [Página Ejes](#2-página-ejes)
+
+   i. [Problemáticas y Estrategias](#i-problemáticas-y-estrategias)
+
+   ii. [Resultados](#ii-resultados)
+
+3. [Página Indicadores](#3-página-indicadores)
+
+   i. [Selección del indicador](#i-selección-del-indicador)
+
+   ii. [Factor de interés](#ii-factor-de-interés)
+
+   iii. [Indicadores relacionados](#iii-indicadores-relacionados)
+
+4. [Página Tabla Dinámica](#4-página-tabla-dinámica)
+
+   i. [Resúmen de Datos](#i-resúmen-de-datos)
+
+5. [Página Mapa](#5-página-mapa)
+
+   i. [Selección del indicador mapa](#i-selección-del-indicador-mapa)
+
+   ii. [Mapa](#ii-mapa)
+
+   iii. [Factor de interés mapa](#iii-factor-de-interés-mapa)
+
+6. [Página Descargas](#6-página-descargas)
+
+   i. [Selección del indicador descargas](#i-selección-del-indicador-descargas)
 
 ***
 
@@ -32,14 +51,14 @@
   <img width="460" height="75" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Menu.png">
 </p>
 
-### i. Ejes
+### ii. Ejes
 En estos apartados encontraremos cada uno de los ejes y un pequeño resumen de lo que se encontrará en cada uno. 
 <p align="center">
   <img width="500" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/ejes%202.png">
   <img width="500" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Ejes.png">
 </p>
 
-### i. Visor y Tabla dinámica 
+### iii. Visor y Tabla dinámica 
 En estos apartados se encontrará una descripción del contenido de cada página.
 <p align="center">
   <img width="550" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Visores%20y%20tabla%20dinamica.png
@@ -53,7 +72,7 @@ En estos apartados se encontrará una descripción del contenido de cada página
 En estos apartados se encontrará información de la problematica y las estrategias de cada uno de los ejes. 
 ![Ejes PE](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Informacion%20ejes.png)
 
-### i. Resultados
+### ii. Resultados
 En este apartado se encontrarán los diferentes resultados de cada indicador.
 ![Resultados](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Resultados.png)
 
@@ -65,12 +84,12 @@ En este apartado se encontrarán los diferentes resultados de cada indicador.
   <img width="760" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/indicador%20de%20interes.png">
 </p>
 
-### i. Factor de interés
+### ii. Factor de interés 
 <p align="center">
   <img width="760" height="300" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/factor%20de%20interes.png">
 </p>
 
-### i. Indicadores relacionados 
+### iii. Indicadores relacionados 
 ![Indicadores reacionados](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/indicadores%20relacionados.png)
 
 ## 4. Página Tabla Dinámica 
@@ -83,16 +102,16 @@ En este apartado se puede seleccionar un indicador y hacer combinaciones de fact
 ## 5. Página Mapa
 ![Página mapa](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/mapa%20pagina.png)
 
-### i. Selección del indicador
+### i. Selección del indicador mapa
 <p align="center">
   <img width="560" height="100" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/indicador%20mapa.png">
 </p>
 
-### i. Mapa
+### ii. Mapa
 Botón "+" para acercar el mapa y botón "-" para alejar el mapa
 ![mapa](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Mapa.png)
 
-### i. Factor de interés
+### iii. Factor de interés mapa
 <p align="center">
   <img width="560" height="100" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/factor%20de%20interes%20mapa.png">
 </p>
@@ -100,7 +119,7 @@ Botón "+" para acercar el mapa y botón "-" para alejar el mapa
 ## 6. Página Descargas
 ![página descargas](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/descargas.png)
 
-### i. Seleccion del indicador 
+### i. Selección del indicador descargas
 ![Seleccion indicador](https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/descargas2.png)
 
 
