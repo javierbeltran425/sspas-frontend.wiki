@@ -213,7 +213,8 @@ A diferencia de la GPLv2, la GPLv3 contiene una licencia explícita de patentes 
 
 La GPLv3 es compatible con más licencias que la GPLv2; le permite efectuar combinaciones con código que tenga determinados requisitos adicionales que no figuran en la propia GPLv3.
 
+<p align="center">
+  <img width="460" height="350" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/Gplv3.png">
 
-
-
-
+<p align="center">
+  <img width="760" height="450" src="https://raw.githubusercontent.com/javierbeltran425/sspas-frontend/main/Images/1Gplv3.png">
