@@ -13,6 +13,6 @@
 - [4. Licencia](#4-Licencia)
 
 
-## 1. Teconoligas 
+## 1. Tecnologías
 
 
